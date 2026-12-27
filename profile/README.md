@@ -50,6 +50,10 @@ It is designed to model light using wavelength-dependent transport, supporting e
 
 Bezel is the physics layer used by Atlas, built around high-performance rigid-body and simulation technology.
 
+### Mirage
+
+Mirage is a Rust-based disassembler for macOS, Linux and Windows focused on design and speed.
+
 ## What we care about
 
 We are especially interested in:
